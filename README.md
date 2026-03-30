@@ -1,7 +1,7 @@
 ![Chanpoe's GitHub stats](https://github-readme-stats.vercel.app/api?username=Chanpoe&show_icons=true&count_private=true&theme=cobalt)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C857%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C865%20hrs%2056%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.90%20million%20lines%20of%20code-blue?style=flat)
 
@@ -11,15 +11,15 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    39 hrs 13 mins      ████████████████████████░   94.69 % 
-Markdown                 2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
+Other                    44 hrs              ████████████████████████░   95.31 % 
+Markdown                 2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
 
 🔥 Editors: 
-Chrome                   41 hrs 25 mins      █████████████████████████   100.00 % 
+Chrome                   46 hrs 9 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      26 hrs 22 mins      ████████████████░░░░░░░░░   63.65 % 
-Windows                  15 hrs 3 mins       █████████░░░░░░░░░░░░░░░░   36.35 % 
+Mac                      27 hrs              ███████████████░░░░░░░░░░   58.50 % 
+Windows                  19 hrs 9 mins       ██████████░░░░░░░░░░░░░░░   41.50 % 
 ```
 
 **I Mostly Code in Python** 
@@ -35,5 +35,5 @@ Java                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026/03/29 16:20:29 UTC
+ Last Updated on 2026/03/30 16:36:01 UTC
 <!--END_SECTION:waka-->
