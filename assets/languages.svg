@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<title>Most used languages</title>
+<style>
+text {font: 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#364152}
+.heading {font-size:18px;font-weight:650;fill:#0969da}
+.number {font-weight:600;font-variant-numeric:tabular-nums}
+.sub {font-size:12px;fill:#59636e}
+@media (prefers-color-scheme: dark) {
+text {fill:#e6edf3} .heading {fill:#58a6ff} .sub {fill:#a1acb9}
+}
+</style>
+<text x="16" y="30" class="heading" text-anchor="start">Most used languages</text>
+<clipPath id="bar"><rect x="16" y="52" width="368" height="10" rx="5"/></clipPath>
+<rect clip-path="url(#bar)" x="16.000" y="52" width="254.922" height="10" fill="#3572A5"/>
+<circle cx="22" cy="90" r="5" fill="#3572A5"/>
+<text x="34" y="95" class="" text-anchor="start">Python</text>
+<text x="190" y="95" class="number" text-anchor="end">69.3%</text>
+<rect clip-path="url(#bar)" x="270.922" y="52" width="70.613" height="10" fill="#e34c26"/>
+<circle cx="216" cy="90" r="5" fill="#e34c26"/>
+<text x="228" y="95" class="" text-anchor="start">HTML</text>
+<text x="384" y="95" class="number" text-anchor="end">19.2%</text>
+<rect clip-path="url(#bar)" x="341.534" y="52" width="22.339" height="10" fill="#a91e50"/>
+<circle cx="22" cy="121" r="5" fill="#a91e50"/>
+<text x="34" y="126" class="" text-anchor="start">EJS</text>
+<text x="190" y="126" class="number" text-anchor="end">6.1%</text>
+<rect clip-path="url(#bar)" x="363.873" y="52" width="15.369" height="10" fill="#663399"/>
+<circle cx="216" cy="121" r="5" fill="#663399"/>
+<text x="228" y="126" class="" text-anchor="start">CSS</text>
+<text x="384" y="126" class="number" text-anchor="end">4.2%</text>
+<rect clip-path="url(#bar)" x="379.242" y="52" width="4.001" height="10" fill="#f1e05a"/>
+<circle cx="22" cy="152" r="5" fill="#f1e05a"/>
+<text x="34" y="157" class="" text-anchor="start">JavaScript</text>
+<text x="190" y="157" class="number" text-anchor="end">1.1%</text>
+<rect clip-path="url(#bar)" x="383.243" y="52" width="0.757" height="10" fill="#8994a3"/>
+<circle cx="216" cy="152" r="5" fill="#8994a3"/>
+<text x="228" y="157" class="" text-anchor="start">Other</text>
+<text x="384" y="157" class="number" text-anchor="end">0.2%</text>
+</svg>
