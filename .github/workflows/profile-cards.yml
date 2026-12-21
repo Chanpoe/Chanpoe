@@ -1,0 +1,24 @@
+name: Profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 16 * * *'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/cards.py
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+      - run: |
+          git add assets/stats.svg assets/languages.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile cards'
+          git push
